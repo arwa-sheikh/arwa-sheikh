@@ -1,16 +1,32 @@
-## Hi there 👋
+<!-- 🌸 Arwa Sheikh | GitHub Profile README 🌸 -->
 
-<!--
-**arwa-sheikh/arwa-sheikh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h2 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&size=26&pause=1200&color=F472B6&center=true&vCenter=true&width=440&lines=Hello%2C+I'm+Arwa+Sheikh;Computer+Science+Student;Learning+AI+and+Generative+AI" />
+</h2>
 
-Here are some ideas to get you started:
+<p align="center">
+  🌷 ✨ 🌙 💗
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🌸 About Me
+
+Hi, I’m **Arwa Sheikh** 💕  
+A **Computer Science student** who loves learning quietly and growing steadily.
+
+I’m curious about:
+- Artificial Intelligence 🤖  
+- Generative AI ✨  
+- Creating technology that feels gentle, smart, and meaningful  
+
+---
+
+## 🌷 What I’m Doing Right Now
+
+```text
+🌱 studying computer science
+🌱 learning python
+🌱 exploring AI & GenAI
+🌱 building small, pretty projects
+🌱 improving every day
