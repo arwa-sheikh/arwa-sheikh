@@ -37,6 +37,6 @@ counting of visitors to this page in this section started from June 12, 2022
 ```text
 🌱 studying computer science
 🌱 learning python
-🌱 exploring AI & GenAI
+🌱 exploring AI & GenAI & Agents
 🌱 building small, pretty projects
 🌱 improving every day
